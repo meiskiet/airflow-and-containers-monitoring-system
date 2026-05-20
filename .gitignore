@@ -1,0 +1,37 @@
+# Environment variables
+.env
+.env.*
+
+# Airflow runtime files
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# AWS / SSH keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Docker runtime / local volumes
+postgres-db-volume/
+prometheus-data/
+grafana-data/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Backup compose files
+docker-compose.yml.bak*

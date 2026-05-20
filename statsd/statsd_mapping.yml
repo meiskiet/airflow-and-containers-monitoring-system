@@ -1,0 +1,30 @@
+mappings:
+  - match: "airflow.*.*"
+    name: "airflow_${1}_${2}"
+    labels:
+      component: "${1}"
+      metric: "${2}"
+
+  - match: "airflow.*.*.*"
+    name: "airflow_${1}_${2}_${3}"
+    labels:
+      component: "${1}"
+      metric_1: "${2}"
+      metric_2: "${3}"
+
+  - match: "airflow.*.*.*.*"
+    name: "airflow_${1}_${2}_${3}_${4}"
+    labels:
+      component: "${1}"
+      metric_1: "${2}"
+      metric_2: "${3}"
+      metric_3: "${4}"
+
+  - match: "airflow.*.*.*.*.*"
+    name: "airflow_${1}_${2}_${3}_${4}_${5}"
+    labels:
+      component: "${1}"
+      metric_1: "${2}"
+      metric_2: "${3}"
+      metric_3: "${4}"
+      metric_4: "${5}"
